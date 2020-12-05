@@ -1,0 +1,5 @@
+Welcome to the Open-Pit-Mine-Autonomous-Bot wiki!
+
+In this project, we presented our various attempts to make an autonomous bot for working in an open-pit mine. Open-pit, open-cast or open cut mining is a surface mining technique of extracting rock or minerals from the earth by their removal from an open pit or borrow. We eventually arrived at the solution of using AprilTags for driving the bot based on the coordinates of the mining pit. The live coordinates from the camera above the pit is compared to the coordinates of the path on which it was previously driven. These coordinates are stored to and accessed from a CSV file.
+
+A python-based GUI was also designed to make the process of training and testing the bot more effecient. The autonomous bot also comes with some fallback conditions to prevent itself from falling inside the pit and getting devastated. The bot exchanges data between Arduino and Raspberry Pi using serial communication.
